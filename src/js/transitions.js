@@ -144,6 +144,9 @@ function runPageLeaveAnimation(current, next) {
   tl.to(next, { scale: 1, duration: 0.8, ease: 'expo.inOut' }, 0.8);
   tl.to(next, { clipPath: 'rect(0% 100% 100% 0% round 0em)', duration: 0.5 }, 1.1);
 
+  // Titel van de nieuwe pagina komt op terwijl de pagina naar vol scherm groeit (hero-intro.js)
+  tl.call(() => window.playHeroIntro?.(next), null, 1.05);
+
   return tl;
 }
 

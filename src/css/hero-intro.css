@@ -1,0 +1,21 @@
+/* Hero-intro (hero-intro.js): titel en teksten verborgen tot de animatie start, zodat ze
+   niet eerst even in beeld flitsen. Start het script niet, dan verschijnen ze na 4 s vanzelf. */
+@media (prefers-reduced-motion: no-preference) {
+  .w-mod-js :is(.section__hero, .section__page-hero, .contact__intro):not([data-hero-intro])
+    :is(h1, .hero__priming, .meta-row, .hero__text, .pain__text, .contact__lead, .hero__intro + .btn-icon-link, .page-hero__actions, .hero__usps, .contact__details) {
+    opacity: 0;
+    animation: hero-intro-fallback 0.4s 4s forwards;
+  }
+}
+
+@keyframes hero-intro-fallback {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Masker per woord: iets ruimer, zodat staartletters (g, j, p) en accenten heel blijven */
+.hero-intro__word-mask {
+  padding: 0.1em 0.04em 0.18em;
+  margin: -0.1em -0.04em -0.18em;
+}

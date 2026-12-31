@@ -35,3 +35,11 @@ html.is-page-transition body > .site-footer {
   flex-shrink: 0;
 }
 
+
+/* Mobiel is de hero van de homepage zo hoog als zijn inhoud. In de container van 100vh
+   rekt hij tijdens de overgang op tot het hele scherm, en verspringt de titel erna. */
+@media (max-width: 767px) {
+  html.is-page-transition .hero-wrap {
+    height: auto;
+  }
+}
