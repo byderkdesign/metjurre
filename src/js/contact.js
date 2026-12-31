@@ -70,6 +70,11 @@ function initContact(scope = document, { previousPath = '', introDelay = 0 } = {
     // Eigen meldingen in plaats van de standaardballonnen van de browser
     form.noValidate = true;
 
+    // Deze twee zijn via de Webflow-API niet te zetten: de hint in een veld staat er
+    // als data-placeholder, en een knop zonder type zou het formulier versturen
+    form.querySelectorAll('[data-placeholder]').forEach((el) => (el.placeholder = el.dataset.placeholder));
+    if (back) back.type = 'button';
+
     steps.forEach((step, i) => {
       const title = step.querySelector('.form-step__title');
       title.id = title.id || `stap-${i + 1}`;
