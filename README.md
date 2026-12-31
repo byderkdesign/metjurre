@@ -24,11 +24,11 @@ Eigen code (CSS en JS) voor de Webflow-site **Met Jurre**. De opbouw, classes en
 | `src/css/base.css` | Basis: lopende tekst op text-wrap pretty, scrollbar blijft staan als het menu opent, achtergrond en schaduwlaag voor de paginaovergang, secties krimpen niet tijdens de overgang | Site head |
 | `src/css/hero.css` | Hero: scheidingslijn bij "Bekend van" en de logo-SVG's (foto, gloed en opmaak staan in Webflow) | Site head |
 | `src/js/reviews.js` | Review-sectie: aantal reviews en slider met voortgangsbalk en pijlen | Site footer |
-| `src/css/contact.css` | Contactpagina: iconen, focus- en foutstatus van velden, select-pijl en verstuurknop | Site head |
+| `src/css/contact.css` | Contactpagina: iconen, formulier in stappen (één stap tegelijk, gekozen antwoord, fouten) en verstuurknop. Opmaak staat in Webflow | Site head |
 | `src/css/shapes.css` | Vormentaal: uitsparingen met holle hoeken (hero, werkwijze, over mij, podcast, kaarten, contact, stappen, footer). Laatst laden | Site head |
 | `src/css/page-hero.css` | Pagina-hero: uitsparing en donkere kerncijfers (blok, foto en opmaak staan in Webflow) | Site head |
 | `src/js/shapes.js` | Rekent per blok de vorm met uitsparing uit en zet die als `--notch-clip` (clip-path) | Site footer |
-| `src/js/contact.js` | Contactpagina: onderwerpen (en `?onderwerp=`), placeholders, "(optioneel)" en formulier na een overgang opnieuw koppelen | Site footer |
+| `src/js/contact.js` | Contactpagina: formulier in stappen met GSAP, keuze vooraf op basis van de vorige pagina of `?onderwerp=`, en versturen na een Barba-overgang (Webflow laadt zijn formulierscript alleen op de contactpagina zelf) | Site footer |
 | `assets/img/` | Bronbestanden van afbeeldingen (de foto van de bento-kaart staat nu als asset in Webflow) | — |
 | `scripts/sync-spotify.mjs` | Zet nieuwe Spotify-afleveringen in het Webflow CMS (dagelijks via GitHub Actions) | `.github/workflows/sync-spotify.yml` |
 | `docs/` | DONDRS-framework v2.0, de framework-check van de homepage en de [Spotify-koppeling](docs/spotify-koppeling.md) | — |
